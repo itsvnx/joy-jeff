@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeff &amp; Joy</title>
+<meta name="description" content="Join Jeff and Joy as they renew their vows on March 13, 2027 at Hotel Tropika, Davao City.">
+<meta name="theme-color" content="#14213d">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Pinyon Script stays only as a backup in case the Ballerina Script file is missing -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=Montserrat:wght@300;400;500&family=Pinyon+Script&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+<!-- ============ 1. OPENING ENVELOPE ============ -->
+<!-- Four paper flaps cover the screen. script.js draws their shapes to fit any screen size. -->
+<div class="gate" id="gate">
+  <div class="env" id="env">
+    <div class="flap f-left"><div class="face front"><div class="shade"><div class="paper"></div></div></div><div class="face back"><div class="liner"></div></div></div>
+    <div class="flap f-right"><div class="face front"><div class="shade"><div class="paper"></div></div></div><div class="face back"><div class="liner"></div></div></div>
+    <div class="flap f-bottom">
+      <div class="face front">
+        <div class="shade"><div class="paper"></div></div>
+        <div class="print bottom-print">
+          <p class="gate-hint">Tap the seal to open</p>
+          <p class="gate-names foil">Jeff &amp; Joy</p>
+          <p class="gate-date">March 13, 2027 · Davao City</p>
+        </div>
+      </div>
+      <div class="face back"><div class="liner"></div></div>
+    </div>
+    <div class="flap f-top">
+      <div class="face front">
+        <div class="shade"><div class="paper"></div></div>
+        <p class="print gate-kicker">You have received an invitation</p>
+        <button class="seal" id="sealBtn" aria-label="Open the invitation">
+          <span class="seal-halo" aria-hidden="true"></span>
+          <svg viewBox="-60 -60 120 120" aria-hidden="true">
+<defs><radialGradient id="wax" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#f6bcc5"/><stop offset=".35" stop-color="#d0717f"/><stop offset=".75" stop-color="#a2475a"/><stop offset="1" stop-color="#6f2a3a"/></radialGradient>
+<radialGradient id="waxIn" cx="60%" cy="65%" r="70%"><stop offset="0" stop-color="#d0717f"/><stop offset="1" stop-color="#a2475a"/></radialGradient></defs>
+<path d="M52.3,0.0 L52.2,3.7 L51.0,7.2 L50.0,10.6 L49.5,14.2 L48.7,17.7 L46.9,20.9 L45.0,23.9 L43.4,27.1 L41.8,30.4 L39.2,32.9 L35.3,34.1 L31.0,34.4 L27.7,35.5 L25.9,38.3 L24.3,42.1 L22.1,45.3 L19.0,46.9 L15.5,47.8 L12.2,49.0 L8.9,50.4 L5.4,51.2 L1.8,51.2 L-1.8,51.2 L-5.5,51.9 L-9.3,52.5 L-12.9,51.6 L-15.7,48.4 L-17.9,44.3 L-20.2,41.3 L-23.2,40.2 L-26.8,39.8 L-30.2,38.7 L-32.9,36.5 L-35.2,34.0 L-37.8,31.7 L-40.5,29.4 L-42.7,26.7 L-44.2,23.5 L-46.1,20.5 L-49.0,17.8 L-52.1,14.9 L-53.4,11.4 L-52.2,7.3 L-49.6,3.5 L-47.7,0.0 L-47.5,-3.3 L-48.0,-6.7 L-47.8,-10.2 L-46.6,-13.4 L-45.3,-16.5 L-44.4,-19.8 L-43.3,-23.0 L-41.4,-25.9 L-39.1,-28.4 L-37.4,-31.3 L-36.7,-35.4 L-35.9,-39.9 L-33.8,-43.3 L-30.1,-44.6 L-25.7,-44.5 L-21.8,-44.6 L-18.5,-45.8 L-15.4,-47.3 L-12.0,-48.1 L-8.5,-48.1 L-5.1,-48.3 L-1.7,-48.7 L1.7,-48.8 L5.0,-47.6 L8.1,-45.9 L11.3,-45.4 L15.2,-46.7 L19.6,-48.4 L23.7,-48.6 L26.8,-46.4 L29.1,-43.1 L31.3,-40.1 L34.1,-37.8 L36.7,-35.5 L38.8,-32.5 L40.4,-29.3 L42.1,-26.3 L44.1,-23.4 L45.3,-20.2 L45.0,-16.4 L44.1,-12.6 L44.4,-9.4 L46.8,-6.6 L50.2,-3.5Z" fill="url(#wax)"/>
+<circle r="40" fill="url(#waxIn)"/>
+<circle r="40" fill="none" stroke="#6e3440" stroke-opacity=".45" stroke-width="1.6"/>
+<circle r="41.3" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width=".9"/>
+<g fill="#6e3440" fill-opacity=".6"><ellipse cx="14.4" cy="30.8" rx="1.9" ry="4.4" transform="rotate(120 14.4 30.8)"/><ellipse cx="23.6" cy="24.5" rx="1.9" ry="4.4" transform="rotate(101 23.6 24.5)"/><ellipse cx="30.3" cy="15.4" rx="1.9" ry="4.4" transform="rotate(82 30.3 15.4)"/><ellipse cx="33.7" cy="4.7" rx="1.9" ry="4.4" transform="rotate(63 33.7 4.7)"/><ellipse cx="33.4" cy="-6.5" rx="1.9" ry="4.4" transform="rotate(44 33.4 -6.5)"/><ellipse cx="29.4" cy="-17.0" rx="1.9" ry="4.4" transform="rotate(25 29.4 -17.0)"/><ellipse cx="22.3" cy="-25.7" rx="1.9" ry="4.4" transform="rotate(6 22.3 -25.7)"/><ellipse cx="-14.4" cy="30.8" rx="1.9" ry="4.4" transform="rotate(240 -14.4 30.8)"/><ellipse cx="-23.6" cy="24.5" rx="1.9" ry="4.4" transform="rotate(259 -23.6 24.5)"/><ellipse cx="-30.3" cy="15.4" rx="1.9" ry="4.4" transform="rotate(278 -30.3 15.4)"/><ellipse cx="-33.7" cy="4.7" rx="1.9" ry="4.4" transform="rotate(297 -33.7 4.7)"/><ellipse cx="-33.4" cy="-6.5" rx="1.9" ry="4.4" transform="rotate(316 -33.4 -6.5)"/><ellipse cx="-29.4" cy="-17.0" rx="1.9" ry="4.4" transform="rotate(335 -29.4 -17.0)"/><ellipse cx="-22.3" cy="-25.7" rx="1.9" ry="4.4" transform="rotate(354 -22.3 -25.7)"/></g>
+</svg>
+          <span class="seal-mono" aria-hidden="true">J&amp;J</span>
+        </button>
+      </div>
+      <div class="face back"><div class="liner"></div></div>
+    </div>
+    <div class="sheen" aria-hidden="true"></div>
+  </div>
+</div>
+
+<!-- falling petals (drawn by script.js) -->
+<canvas id="petals" aria-hidden="true"></canvas>
+
+<!-- ============ 2. NAVIGATION ============ -->
+<nav class="nav" id="nav" aria-label="Main">
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#story">Our story</a></li>
+    <li><a href="#details">Details</a></li>
+    <li><a href="#dresscode">Dress code</a></li>
+    <li><a href="#ceremony">Ceremony</a></li>
+    <li><a href="#entourage">Entourage</a></li>
+    <li><a href="#map">Map</a></li>
+    <li class="menu-only"><a href="#faq">FAQs</a></li>
+  </ul>
+  <a href="#top" class="mono" aria-label="Back to top">J&amp;J</a>
+  <div class="nav-actions">
+    <a href="#rsvp" class="pill" aria-label="RSVP">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="1"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg>
+      <span>RSVP</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- ============ 3. HERO ============ -->
+<header class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+  <div class="hero-in">
+    <p class="kicker">Together with God and our families</p>
+    <h1 class="foil">Jeff &amp; Joy<span class="spark" aria-hidden="true"></span><span class="spark" aria-hidden="true"></span><span class="spark" aria-hidden="true"></span><span class="spark" aria-hidden="true"></span></h1>
+    <p class="date"><span>Saturday · March 13, 2027</span> <span>· 3:00 PM</span></p>
+    <p class="place">Hotel Tropika, Davao City</p>
+
+    <div class="cd" id="countdown" aria-label="Countdown to the ceremony">
+      <div class="lux lux-dark"><b data-u="d">0</b><span>Days</span></div>
+      <div class="lux lux-dark"><b data-u="h">0</b><span>Hours</span></div>
+      <div class="lux lux-dark"><b data-u="m">0</b><span>Minutes</span></div>
+      <div class="lux lux-dark"><b data-u="s">0</b><span>Seconds</span></div>
+    </div>
+    <a href="#rsvp" class="btn-hero">RSVP</a>
+  </div>
+
+  <a href="#story" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+  <!-- soft arch at the bottom of the hero, with a hairline and a small diamond at the top -->
+  <svg class="curve" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path class="curve-line" d="M0 84Q720 -24 1440 84"/>
+    <path d="M0 120V96Q720 -12 1440 96V120Z"/>
+  </svg>
+  <span class="curve-gem" aria-hidden="true"></span>
+</header>
+
+<!-- ============ 4. OUR STORY ============ -->
+<section id="story">
+  <div class="split">
+    <div class="photo-wrap" data-reveal>
+      <div class="photo arch" role="img" aria-label="Jeff and Joy standing together, he in a dark suit and she in a pink and orange dress"></div>
+    </div>
+    <div class="txt" data-reveal>
+      <p class="eyebrow">Our story</p>
+      <h2>Twice, and forever</h2>
+      <span class="rule"></span>
+      <p>Jeff and Joy first exchanged vows on November 4, 2022, at the District Court of San Diego, California.</p>
+      <p>Now they celebrate again, this time before God and with the family and friends who have walked beside them.</p>
+    </div>
+  </div>
+
+  <!-- small journey timeline -->
+  <div class="journey" data-reveal>
+    <div class="j-point">
+      <span class="j-year">2022</span>
+      <strong>November 4</strong>
+      <small>First vows · San Diego, California</small>
+    </div>
+    <div class="j-line"><span class="j-heart" aria-hidden="true">&#9825;</span></div>
+    <div class="j-point">
+      <span class="j-year">2027</span>
+      <strong>March 13</strong>
+      <small>Before God · Davao City</small>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. QUOTE BAND ============ -->
+<section class="quote">
+  <p data-reveal>Once at the courthouse.<br>Now before everyone we love.</p>
+</section>
+
+<!-- ============ 6. THE DETAILS ============ -->
+<section id="details" class="center">
+  <p class="eyebrow" data-reveal>Save the date</p>
+  <h2 data-reveal>The details</h2>
+  <span class="rule"></span>
+  <p class="lead invite-line" data-reveal>Together with our families, Jeff and Joy joyfully invite you to witness them renew their vows before God.</p>
+  <div class="arches">
+    <div class="arch-card" data-reveal><h3>Date</h3><p>Saturday<br>March 13, 2027</p></div>
+    <div class="arch-card" data-reveal><h3>Ceremony</h3><p>3:00 PM<br>Hotel Tropika<br>Davao City</p></div>
+    <div class="arch-card" data-reveal><h3>Reception</h3><p>Follows the ceremony<br>Palmera Hall<br>Hotel Tropika</p></div>
+    <div class="arch-card" data-reveal><h3>Host</h3><p>Ms. Maria Ellen<br>Recla Ople</p></div>
+  </div>
+  <div class="cal" data-reveal>
+    <a class="btn-line" id="gcal" href="#" target="_blank" rel="noopener">Add to Google Calendar</a>
+    <a class="btn-line" id="ical" href="#" download="jeff-and-joy.ics">Add to Apple / Outlook</a>
+  </div>
+</section>
+
+<!-- ============ 6b. DRESS CODE ============ -->
+<section id="dresscode" class="center attire">
+  <p class="eyebrow" data-reveal>What to wear</p>
+  <h2 data-reveal>Dress code</h2>
+  <span class="rule"></span>
+  <p class="lead" data-reveal>Semi-formal to formal. Most of all, wear your best neat self.</p>
+
+  <div class="duo lux" data-reveal>
+    <p class="duo-plaque">The entourage</p>
+    <div class="duo-stage">
+      <ul class="duo-labels left">
+        <li class="hd">Gentlemen</li>
+        <li style="--y:15.2%"><b>Shirt</b>Collared button-down</li>
+        <li style="--y:32%"><b>Suit</b>Navy blue</li>
+        <li style="--y:69.5%"><b>Pants</b>Tailored</li>
+        <li style="--y:96.9%"><b>Shoes</b>Formal</li>
+      </ul>
+      <svg class="duo-art" viewBox="0 0 890 1280" role="img" aria-label="A faceless couple: the man in a navy blue three-piece suit with a white shirt and dusky pink tie, the woman in a long dusky pink one-shoulder gown">
+        <image href="assets/dresscode.jpg" width="890" height="1280"/>
+        <g class="duo-leaders" fill="none" stroke="#c3a06a" stroke-width="1.6">
+          <path d="M0 195 H230"/><path d="M0 410 H70"/><path d="M0 890 H160"/><path d="M0 1240 H150"/>
+          <path d="M890 410 H630"/><path d="M890 890 H650"/><path d="M890 1190 H800"/>
+          <g fill="#c3a06a" stroke="none"><circle cx="230" cy="195" r="5"/><circle cx="70" cy="410" r="5"/><circle cx="160" cy="890" r="5"/><circle cx="150" cy="1240" r="5"/><circle cx="630" cy="410" r="5"/><circle cx="650" cy="890" r="5"/><circle cx="800" cy="1190" r="5"/></g>
+        </g>
+      </svg>
+      <ul class="duo-labels right">
+        <li class="hd">Ladies</li>
+        <li style="--y:32%"><b>Dress</b>Long or below-knee</li>
+        <li style="--y:69.5%"><b>Style</b>Plain or floral</li>
+        <li style="--y:93%"><b>Footwear</b>Heels or 1-inch heels</li>
+      </ul>
+    </div>
+    <p class="duo-note">Suits are for the groom, patron of honor, best men and principal sponsors. Shirts may have long or short sleeves.</p>
+    <p class="duo-caption"><span>Our colors</span>Navy blue &amp; dusky pink</p>
+  </div>
+
+  <div class="attire-strip lux" data-reveal>
+    <div class="palette">
+      <h4>Guests</h4>
+      <p class="note">Navy blue and dusky pink are our entourage's colors. Guests may wear any color. A few that suit the day:</p>
+      <div class="swatches">
+        <span class="sw"><i style="background:#e2c99a"></i>Champagne</span>
+        <span class="sw"><i style="background:#9fb39a"></i>Sage green</span>
+        <span class="sw"><i style="background:#8fa8c8"></i>Dusty blue</span>
+        <span class="sw"><i style="background:#b08aa6"></i>Mauve</span>
+        <span class="sw"><i style="background:#a3907c"></i>Taupe</span>
+      </div>
+      <p class="fine">Plain or floral</p>
+      <p class="men-note"><b>Gentlemen</b>Collared button-down shirt, long or short sleeves</p>
+    </div>
+    <div class="sponsors">
+      <h4>Principal sponsors</h4>
+      <span class="sw-fav" aria-hidden="true"></span>
+      <p class="fav"><b>Ladies</b>Wear your favorite color. The more colorful, the merrier!</p>
+      <p class="fav"><b>Gentlemen</b>Suit</p>
+    </div>
+  </div>
+
+  <div class="attire-avoid avoid lux" data-reveal>
+    <h4>Please avoid</h4>
+      <ul>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10l1 18h-4.5L12 10l-1.5 11H6z M7 6.5h10"/><path d="M5 19L19 5" class="x"/></svg>Jeans</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17.5c0-3.5 1-6.5 3-7.5l3 2.5 5 1c3.5.6 7 1.8 7 4v1.5H3z M3 16h18"/><path d="M5 19L19 5" class="x"/></svg>Sneakers</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3.5l4 2 4-2 4.5 3.5-2.5 4-2-1.2V20H8V9.8L6 11 3.5 7z M10 4.5l2 3 2-3 M12 7.5v3"/><path d="M5 19L19 5" class="x"/></svg>Polo shirts</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16c2-3 5.5-4.5 9.5-4.5S21 13 21 15v2H3z"/><path d="M5 19L19 5" class="x"/></svg>Flat footwear</li>
+      </ul>
+  </div>
+</section>
+
+<!-- ============ 6c. RSVP ============ -->
+<!-- Both buttons open Google Forms. Links are set in script.js (RSVP_FORM_URL, CANCEL_FORM_URL). -->
+<section id="rsvp" class="center navy rsvp">
+  <p class="eyebrow" data-reveal>Kindly reply</p>
+  <h2 data-reveal>RSVP</h2>
+  <span class="rule"></span>
+  <p class="lead" data-reveal>We have saved a seat in your honor. Kindly let us know if you can celebrate with us.</p>
+
+  <div class="lux rsvp-card" data-reveal>
+    <p class="rsvp-text">A short form asks for your full name and contact number. Coming with family from this invitation? Add them in the same form, up to 10 members.</p>
+    <button type="button" class="btn-solid rsvp-go" data-form="rsvp">RSVP, I'll attend</button>
+    <p class="rsvp-done-note" id="rsvpDoneNote" hidden>Thank you, your RSVP is in.</p>
+    <button type="button" class="link-btn" id="alreadyBtn" aria-controls="cancelBox" aria-expanded="false">Already sent your RSVP?</button>
+    <!-- shown only after the guest has sent the RSVP form (see README: Google Form confirmation link) -->
+    <div class="rsvp-cancel" id="cancelBox" hidden>
+      <p id="cancelNote">Can no longer make it? Cancellations are accepted until <b>February 27, 2027</b>.</p>
+      <button type="button" class="btn-line" data-form="cancel" id="cancelBtn">Cancel my attendance</button>
+    </div>
+    <p class="form-status" id="rsvpStatus" role="status" aria-live="polite"></p>
+  </div>
+</section>
+
+<!-- ============ 7. CEREMONY TIMELINE ============ -->
+<section class="blush" id="ceremony">
+  <div class="center">
+    <p class="eyebrow" data-reveal>The order of our vows</p>
+    <h2 data-reveal>Our ceremony</h2>
+    <span class="rule"></span>
+    <p class="lead" data-reveal>Each symbol carries a promise we make before God.</p>
+  </div>
+
+  <ol class="tl" id="timeline">
+    <li class="tl-fill" aria-hidden="true"></li>
+
+    <li class="tl-item" data-reveal>
+      <span class="tl-dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+      <div class="tl-body lux"><small>3:00 PM</small><h3>The ceremony begins</h3><p>Officiated by a pastor from CCF.</p></div>
+    </li>
+    <li class="tl-item" data-reveal>
+      <span class="tl-dot"><svg viewBox="0 0 24 24"><path d="M5 4h11a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2z"/><path d="M5 18a2 2 0 0 1 2-2h11"/><path d="M11.5 6.5v6M9 9h5"/></svg></span>
+      <div class="tl-body lux"><small>Symbol I</small><h3>The Holy Bible</h3><p>Shared faith, wisdom and spiritual direction.</p></div>
+    </li>
+    <li class="tl-item" data-reveal>
+      <span class="tl-dot"><svg viewBox="0 0 24 24"><circle cx="9" cy="14.5" r="5"/><circle cx="15" cy="14.5" r="5"/><path d="M15 4.5l1.8 1.8L15 8.1l-1.8-1.8z"/></svg></span>
+      <div class="tl-body lux"><small>Symbol II</small><h3>The Rings</h3><p>Unbroken devotion and lifelong commitment.</p></div>
+    </li>
+    <li class="tl-item" data-reveal>
+      <span class="tl-dot"><svg viewBox="0 0 24 24"><rect x="9" y="10" width="6" height="11" rx="1"/><path d="M12 10V8.2"/><path d="M12 2.5c1.6 1.8 1.6 3.4 0 4.6-1.6-1.2-1.6-2.8 0-4.6z"/></svg></span>
+      <div class="tl-body lux"><small>Symbol III</small><h3>The Candles</h3><p>The light on our marital path.</p></div>
+    </li>
+    <li class="tl-item" data-reveal>
+      <span class="tl-dot"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="7" rx="6" ry="2.5"/><path d="M6 7v4c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5V7"/><path d="M6 11v4.5c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5V11"/></svg></span>
+      <div class="tl-body lux"><small>Symbol IV</small><h3>The Coins</h3><p>Prosperity and stewardship.</p></div>
+    </li>
+    <li class="tl-item" data-reveal>
+      <span class="tl-dot"><svg viewBox="0 0 24 24"><path d="M4.5 21v-7h3v7M10.5 21V10h3v11M16.5 21v-7h3v7"/><path d="M12 3.5c1.1 1.3 1.1 2.5 0 3.3-1.1-.8-1.1-2 0-3.3zM6 9.5c.7.8.7 1.6 0 2.1-.7-.5-.7-1.3 0-2.1zM18 9.5c.7.8.7 1.6 0 2.1-.7-.5-.7-1.3 0-2.1z"/></svg></span>
+      <div class="tl-body lux"><small>Symbol V</small><h3>The Unity Candle</h3><p>God's presence and divine guidance.</p></div>
+    </li>
+    <li class="tl-item" data-reveal>
+      <span class="tl-dot"><svg viewBox="0 0 24 24"><path d="M12 3c-3.6 0-5.5 2.8-5.5 6.5V21h11V9.5C17.5 5.8 15.6 3 12 3z"/><path d="M9.5 21c0-4.6.8-8.4 2.5-11.5 1.7 3.1 2.5 6.9 2.5 11.5"/></svg></span>
+      <div class="tl-body lux"><small>Symbol VI</small><h3>The Unity Veil</h3><p>Being “clothed as one,” under God's shelter and protection.</p></div>
+    </li>
+    <li class="tl-item" data-reveal>
+      <span class="tl-dot"><svg viewBox="0 0 24 24"><path d="M12 12c-2-3-4-4.5-6-4.5a4.5 4.5 0 0 0 0 9c2 0 4-1.5 6-4.5s4-4.5 6-4.5a4.5 4.5 0 0 1 0 9c-2 0-4-1.5-6-4.5z"/></svg></span>
+      <div class="tl-body lux"><small>Symbol VII</small><h3>The Cord of Infinity</h3><p>Eternal and unbreakable love.</p></div>
+    </li>
+
+    <li class="tl-item" data-reveal>
+      <span class="tl-dot"><svg viewBox="0 0 24 24"><path d="M8 3h8l-1 6a3 3 0 0 1-6 0z"/><path d="M12 12v8M8.5 20.5h7"/></svg></span>
+      <div class="tl-body lux"><small>After the vows</small><h3>The Reception</h3><p>Follows at Palmera Hall, Hotel Tropika.</p></div>
+    </li>
+
+    <!-- TO ADD A STEP LATER, copy this block, remove the comment marks, and edit the text:
+    <li class="tl-item" data-reveal>
+      <span class="tl-dot"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+      <div class="tl-body lux"><small>TIME HERE</small><h3>TITLE HERE</h3><p>Short description here.</p></div>
+    </li>
+    -->
+  </ol>
+</section>
+
+<!-- ============ 8. ENTOURAGE ============ -->
+<section id="entourage" class="center">
+  <p class="eyebrow" data-reveal>With love and gratitude</p>
+  <h2 data-reveal>Entourage</h2>
+  <span class="rule"></span>
+  <p class="lead" data-reveal>The people standing with us.</p>
+  <p class="host-line" data-reveal><span>Host</span>Ms. Maria Ellen Recla Ople</p>
+  <div class="acc lux" data-reveal>
+    <details><summary>The groom and his team</summary>
+      <dl><dt>Jeffrey Lee Nielsen</dt><dd>Groom</dd><dt>Joe Marconi</dt><dd>Patron of Honor</dd><dt>Ray Julius Amador III Miranda Tabuga</dt><dd>Best Man</dd><dt>Allan Glang</dt><dd>Best Man</dd><dt>Weston Nielsen Quagliero</dt><dd>Groomsman</dd><dt>Clyde Miranda Jalop</dt><dd>Groomsman</dd><dt>Peter Frellvynch Noel A. Miranda</dt><dd>Groomsman</dd><dt>Prinz Franco Neo A. Miranda</dt><dd>Groomsman</dd></dl></details>
+    <details><summary>The bride and her team</summary>
+      <dl><dt>Josephine Miranda Nielsen</dt><dd>Bride</dd><dt>Dra. Maria Hazel Ello</dt><dd>Matron of Honor</dd><dt>Aida Lucila Marie M. Tabuga</dt><dd>Maid of Honor</dd><dt>Graciel Caldoza Glang</dt><dd>Maid of Honor</dd><dt>Kimberley Joy Dumagpi</dt><dd>Bridesmaid</dd><dt>Desiree Faith D. Pelare</dt><dd>Bridesmaid</dd><dt>Sheina Adrienne Miranda Donato</dt><dd>Bridesmaid</dd><dt>Ayah Althea Lontoc Borja</dt><dd>Bridesmaid</dd></dl></details>
+    <details><summary>Our little ones</summary>
+      <dl><dt>Amelia Louis Villas Miranda</dt><dd>Flower Girl</dd><dt>Alainna Caldoza Glang</dt><dd>Flower Girl</dd><dt>Yuna Francesca Ang Jimenez</dt><dd>Flower Girl</dd><dt>Vernice Mitchell P. Martinez</dt><dd>Flower Girl</dd><dt>Ryann Bethia Tabuga Ang</dt><dd>Bible Bearer</dd><dt>Riverre Bryson Tabuga Ang</dt><dd>Ring Bearer</dd><dt>Khalil Jaime Manuel Miranda Polinar</dt><dd>Candle Bearer</dd><dt>Zenjie Clyde Presilda Miranda</dt><dd>Coin Bearer</dd></dl></details>
+    <details><summary>Principal sponsors</summary>
+      <ul><li>Mr. Charles West and Mrs. Genalin Miranda West</li><li>Ret. Lt. Gen. Greg Almerol and Mrs. Lynette C. Almerol</li><li>Ret. Col. Miranilo R. Miranda and Mrs. Gemini Miranda</li><li>Pastor Roy Oliveros and Pastora Rochelle Oliveros</li><li>Mr. Mike Camerino and Ms. Gemma Sotto</li><li>Atty. Melzar Galicia and Mrs. Juvy Ann Galicia</li></ul></details>
+  </div>
+</section>
+
+<!-- ============ 9. MAP ============ -->
+<section id="map" class="center navy">
+  <p class="eyebrow" data-reveal>Find us</p>
+  <h2 data-reveal>Hotel Tropika</h2>
+  <span class="rule"></span>
+  <p class="lead" data-reveal>Km. 7, Lanang, Davao City, Philippines<br>Reception at Palmera Hall</p>
+  <div class="mapbox lux lux-dark" id="mapbox" data-reveal>
+    <div class="map" id="venueMap" aria-label="Map of Hotel Tropika. Drag to move, pinch or scroll to zoom."></div>
+    <div class="map-tools">
+      <button class="map-btn" id="mapFull" aria-label="View map in full screen">
+        <svg class="i-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+        <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>
+      </button>
+      <button class="map-btn" id="mapGo" aria-label="Get directions in Google Maps">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5L3.5 10.6l7.2 2.7 2.7 7.2z"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- pop-up shown before leaving for Google Maps -->
+<dialog class="modal" id="leaveModal" aria-labelledby="leaveTitle">
+  <div class="modal-card lux">
+    <span class="modal-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.5 3.5L3.5 10.6l7.2 2.7 2.7 7.2z"/></svg></span>
+    <h3 id="leaveTitle">You're leaving the invitation</h3>
+    <p id="leaveText">This will open Google Maps with directions to Hotel Tropika. You can come back to this page anytime.</p>
+    <div class="modal-actions">
+      <button type="button" class="btn-line" id="leaveCancel">Stay here</button>
+      <a class="btn-solid" id="leaveGo" href="https://www.google.com/maps/dir/?api=1&amp;destination=Hotel+Tropika+Lanang+Davao+City" target="_blank" rel="noopener">Open Google Maps</a>
+    </div>
+  </div>
+</dialog>
+
+<!-- ============ 10. FAQs ============ -->
+<section id="faq" class="center faq">
+  <p class="eyebrow" data-reveal>Good to know</p>
+  <h2 data-reveal>FAQs</h2>
+  <span class="rule"></span>
+  <div class="acc lux" data-reveal>
+    <details><summary>Can I bring someone with me?</summary>
+      <p>Our celebration is intimate and seating is limited, so we can only welcome the guests named in your invitation. Thank you for understanding.</p></details>
+    <details><summary>Can I bring my kids?</summary>
+      <p>We love your kids, but thought you'd enjoy a night off. Adults only, please!</p></details>
+    <details><summary>What time should I arrive?</summary>
+      <p>We recommend arriving 30 minutes before the ceremony begins. The ceremony starts at 3:00 PM.</p></details>
+    <details><summary>Can I take photos during the ceremony?</summary>
+      <p>Please refrain from taking photos during the ceremony and enjoy the moment with us. We look forward to sharing professional photos afterward.</p></details>
+    <details><summary>Is there parking?</summary>
+      <p>Limited parking is available at the venue on a first-come, first-served basis.</p></details>
+    <details><summary>A privacy note</summary>
+      <p>As this is an intimate celebration, we kindly ask that you keep this invitation private. We can't wait to celebrate with you!</p></details>
+  </div>
+  <!-- Later: add a contact line here, e.g. <p class="lead">For more questions, please contact 09XX XXX XXXX</p> -->
+</section>
+
+<!-- ============ 11. FOOTER ============ -->
+<footer>
+  <p class="closing">We would be so happy to share this day with you.</p>
+  <p class="mono foil">J&amp;J</p>
+  <p>Jeff &amp; Joy · March 13, 2027 · Davao City</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
